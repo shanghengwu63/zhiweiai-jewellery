@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>智为爱 · AI × 珠宝｜合作展厅</title>
 <meta name="description" content="从一枚丹顶鹤胸针出发，走进智为爱的珠宝影像、文化出海、游戏 IP、私人定制与单件查验。">
-<meta property="og:title" content="智为爱 · AI × 珠宝"><meta property="og:description" content="看鹤信海外特辑，体验游戏同款和镜湖戒指定制。">
+<meta property="og:title" content="智为爱 · AI × 珠宝"><meta property="og:description" content="看鹤信海外特辑，体验互动影游、AI 找款与 3D 珠宝设计。">
 <meta property="og:image" content="https://shanghengwu63.github.io/zhiweiai-jewellery/m/cover.jpg"><meta property="og:url" content="https://shanghengwu63.github.io/zhiweiai-jewellery/">
 <meta name="theme-color" content="#450807"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="智为爱珠宝">
@@ -122,22 +122,100 @@ body:has(.wardrobe){background:var(--navy)}.wardrobe{display:flex;flex-direction
 @media(max-width:365px){.bar.eng{font-size:12px}.eng .swap{font-size:13px}.eng .share{width:auto;font-size:12px}.garden .lines button{font-size:18px}.eng{padding-inline:3%}}
 
 @media(max-width:370px) and (min-aspect-ratio:1/2){.head .fastqr+a{margin-left:auto}.frame.f0 picture img{object-position:50% 41%}.head{background:transparent}.head a{text-shadow:0 1px 4px #260000cc}}
+
+.quickLab,.genre,.styleShelf nav{display:flex;align-items:center;justify-content:space-evenly;max-width:1000px;margin:auto}
+.quickLab{gap:3%;padding:6px 3%;border-bottom:1px solid var(--rule)}
+.quickLab a{font-size:clamp(12px,3.4vw,15px);gap:.32em}
+.quickLab svg{width:1.1em;color:#902719}
+.scenePromo{display:block;position:relative;max-width:1050px;margin:20px auto;color:#fff4e7}
+.scenePromo img{height:clamp(297px,113vw,510px);object-position:center 31%}
+.scenePromo>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:end;align-items:start;padding:6%;background:linear-gradient(transparent 41%,#1b0502dc)}
+.scenePromo h2{margin:.3em 0}.scenePromo span{display:flex;align-items:center;gap:1em;font-size:14px;min-height:40px;border-bottom:1px solid}
+.scenePromo small{letter-spacing:.12em}
+.reel .sim{position:absolute;top:2.9%;right:3.3%;font-weight:500;font-size:clamp(10px,2.78cqw,13px);white-space:nowrap;display:block;letter-spacing:0;background:#100a089c;color:#fff8ef;padding:.22em .55em;line-height:1.45;pointer-events:none}
+.actions small{font-size:clamp(12px,3.43cqw,17px);font-weight:650;font-variant-numeric:tabular-nums}
+.reel:has(.playing) .sim{visibility:hidden}
+.reel:not(.dy) .feedbar{text-align:left;left:5.5%;width:auto}
+.chatbox h2{margin-bottom:4px}.chatbox>small{color:#766456}.threads{margin:18px 0 0;max-height:40svh;overflow:auto}.threads article{display:flex;gap:14px;border-top:1px solid var(--rule);padding:13px 0}
+.threads i{font:500 16px var(--song);background:#efe2cc;color:#531c11;display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:50%}.threads b{font-size:13px;color:#635446}.threads p{font:15px/1.7 var(--body);margin:.2em 0;overflow-wrap:anywhere}.threads article div{min-width:0}
+#note{display:flex;align-items:stretch;gap:7px;margin-block:12px 6px}#note input{min-width:0;margin:0}#note .solid{width:auto;min-height:44px;flex:none;padding-inline:16px}
+.genre{max-width:740px;font-size:clamp(12px,3.42vw,15px);color:#493d35;background:var(--ivory)}
+.genre a{flex:1;display:flex;align-items:center;justify-content:center;height:48px;white-space:nowrap}.genre a[aria-current]{color:#8d1814;box-shadow:inset 0 -2px #8d1814;font-weight:650}
+.scene-palace{--navy:#2b0f09}.scene-speed{--navy:#062129}.scene-wuxia{--navy:#241d19}
+.midnight .orb>p.fine{color:#d9cdbf}.midnight .orb>div>.solid{width:100%;max-width:370px}
+.midnight .cast>div{pointer-events:none;background:linear-gradient(transparent,var(--navy) 97%);padding:20% 6% 4%}
+.midnight .cast h1{font-size:clamp(32px,8vw,52px)}.cast img{object-position:center 28%}
+.scene-wuxia .cast img,.wardrobe.scene-wuxia .portrait>img{object-position:center 57%}
+.scene-wuxia .cast .photo{height:min(66svh,139vw)}
+.scene-wuxia .cast>div{padding:2% 6% 4%;text-shadow:1px 2px 9px #080000;background:linear-gradient(transparent,#271713c2);text-align:left}
+.scene-wuxia .cast p{margin:.15em 0}.scene-wuxia .cast h1{width:43%}.scene-wuxia .cast em{font-size:.47em;display:block;margin:0}
+.wardrobe{min-height:calc(100svh - var(--bar) - 48px)}.wardlinks{display:flex;gap:26px;justify-content:center}.wardlinks .textbutton{margin:0}
+.wardrobe.scene-palace .portrait>img,.scene-palace .cast img{object-position:center 18%}
+.wardrobe.scene-wuxia .badge{bottom:3%}
+.wardrobe .badge{background:#0003;padding:2px 8px 2px 2px}
+.wardrobe:not(.scene-ip) .wearCtl h2{display:block}
+.wardrobe .wearCtl .solid{width:100%}
+.twinpass .lines>div{padding-block:10px}.twinpass span svg{color:#5f7756;margin-right:6px}
+.gamePass{max-width:820px}.gamePass .link{margin-top:12px}
+.filmChoice{background:#200b07;color:#fff2db;min-height:calc(100svh - var(--bar));display:grid;grid-template-rows:1fr auto;max-width:1240px;margin:auto}
+.branchImage{position:relative;min-height:310px}.branchImage img{height:100%;position:absolute;object-position:50% 25%}
+.branchImage small{position:absolute;inset:auto 0 0;padding:75px 6% 15px;background:linear-gradient(transparent,#200b07);letter-spacing:.13em}
+.decision{padding:5px 6% 24px}.decision h1{font-size:clamp(22px,6.3vw,41px)}.decision p{font-size:15px;margin-block:.7em 1.2em}.decision>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.decision .outline{border-color:#dbc095;color:#ffe8c4}.decision .solid{background:#f5e8cd;color:#31130a}.decision>div>*{font-size:15px;padding:11px}.decision .textbutton{margin-left:1.4em}
+body:has(.filmChoice){background:#200b07}
+.styleShelf{background:#f3ede2}.styleShelf nav{max-width:650px;gap:4px;padding:9px 4% 6px}
+.styleShelf a{display:block;text-align:center;flex:1;min-width:0;border-bottom:2px solid transparent}.styleShelf a[aria-current]{border-color:#92201b;color:#92201b}.styleShelf img{aspect-ratio:1.32}.styleShelf b{font-size:13px;display:block;line-height:2}
+.high .fit{background:#e6dfd5;aspect-ratio:4/4.9;height:auto;max-height:56svh}.high .fit .photo img{object-position:50% 47%}
+.high .options>small,.picks small{color:#7f3024;letter-spacing:.075em}
+.high .options h1{margin-top:6px}.designBrief{padding:44px 0;background:#eee7db}.designBrief .photo{max-height:65svh}
+.salonNext{text-align:center;padding-block:20px}
+.twinStudio,.lens{display:grid;align-items:center;max-width:1080px;margin-inline:auto}
+.stage{position:relative;width:100%;height:clamp(288px,44svh,590px);background:radial-gradient(ellipse at 46% 32%,#304139,#0c211d 53%,#041110);color:#f5ead8;overflow:hidden}
+#gemStage{width:100%;height:100%;cursor:grab;display:grid;place-items:center;overflow:hidden}#gemStage:active{cursor:grabbing}#gemStage canvas{display:block}#gemStage img{height:100%;object-fit:contain}
+.engrave,#rotate{position:absolute;pointer-events:none;left:5%;z-index:1;color:#f7e9ce}.engrave{top:5%;letter-spacing:.2em;font-size:11px}#rotate{bottom:3%;font-size:12px}
+.tuning{padding:25px 5.5% 35px}.tuning h1{font-size:33px}.tuning p{font-size:15px;margin:10px 0 14px}
+.tuning label{margin:17px 0 10px;font-size:15px}.tuning output{float:right;font-variant-numeric:tabular-nums;color:#8a2019}.tuning input{display:block}.tuning p.fine{font-size:13px}
+.twinThumb{background:#122721;margin:0 0 17px}.twinThumb img{width:100%;height:185px;object-fit:contain}
+.lens{margin-block:22px 46px;gap:24px}.lensHero{position:relative}.lensHero img{height:clamp(260px,35svh,570px);object-position:50% 45%}.lensHero>div{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#1a1008cb);padding:56px 6% 20px;color:#fff}.lensHero small{font-size:11px;letter-spacing:.12em}
+.lensHero h1{font-size:29px;margin-top:5px}.lens h2{font-size:25px}.lensContent p{margin:.7em 0 1em}.lensContent .solid{width:100%}
+.lensExamples{margin-top:20px}.lensExamples>div{margin:9px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.lensExamples img{aspect-ratio:1;object-fit:cover}
+#matches a,.techStrip a,.query{display:flex;align-items:center;border-top:1px solid var(--rule);padding:12px 0;gap:18px}.query canvas{width:46px;height:46px}
+#matches a>img{width:84px;height:84px}#matches small,.techStrip small{display:block;color:#726352}#matches svg,.query button,.techStrip svg{margin-left:auto}#matches h3{font-size:18px}
+.techStrip{background:#efe9de;padding-block:44px}.techStrip h2{margin-bottom:25px}.techStrip i{font-size:22px;color:#791507}.techStrip a{padding-block:20px}.techStrip b{font:18px var(--song)}.techStrip small{margin-top:4px}
+.picks{max-width:990px;margin:34px auto}.picksTop h1{font-size:clamp(28px,7vw,42px)}.picksTop{max-width:680px}.picks article{margin-block:24px 42px;border-top:1px solid var(--rule);padding-top:30px;display:grid;gap:22px;align-items:center}
+.picks article .photo{aspect-ratio:1.11}.picks article h2{font-size:26px;margin-top:6px}.picks article p{font-size:15px;margin:.6em 0}.picks .testPlan{color:#594738}.picks details{margin-top:16px}.picks summary{font-size:15px}.picks details a{font-size:14px;display:inline-flex;gap:4px;align-items:center;min-height:44px;text-decoration:underline}
+@media(min-width:800px){
+ .scenePromo{max-width:850px;display:flex;align-items:center;background:#230604}.scenePromo img{width:51%;height:480px}.scenePromo>div{background:none;position:static;padding:4%;width:49%}.scenePromo h2{font-size:29px}
+ .filmChoice{grid-template-columns:1fr 1fr;grid-template-rows:auto}.decision{align-self:center;padding:10%}.branchImage img{max-height:100svh}
+ .twinStudio,.lens,.picks article{grid-template-columns:1fr 1fr;gap:5%}.twinStudio{padding:36px 4%}.tuning{padding-inline:0}.stage,.lensHero img{height:480px}.picks article .photo{aspect-ratio:4/5}.styleShelf nav{padding-inline:0}
+ .high .fit{max-height:684px}.lens{align-items:start;margin:52px auto}.midnight .orb{padding-block:62px}
+ .wardrobe .portrait{height:calc(100svh - var(--bar) - 48px)}.scene-wuxia .cast .photo{height:clamp(635px,64vw,855px)}
+}
+@media(max-width:365px){.quickLab a{font-size:12px}.genre{font-size:12px}.styleShelf img{aspect-ratio:1.45}.decision{padding-inline:5%}.reel .sim{font-size:10px}}
+
+.twinStudio,.modelDeck,.tuning,.lensContent,.lensHero,.decision{min-width:0;width:100%}.twinStudio,.lens,.filmChoice{grid-template-columns:minmax(0,1fr)}
+#gemStage{display:flex;align-items:center;justify-content:center}#gemStage canvas{max-width:100%;max-height:100%}
+.threads{scrollbar-width:thin}.actions button{font-variant-numeric:tabular-nums}
+@media (min-width:800px){.twinStudio,.filmChoice,.lens{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (min-height:690px) and (max-width:779px){.home{height:calc(100svh - 57px - env(safe-area-inset-bottom))}.index{padding-bottom:1.45svh}.quickLab{background:#f8f1e7;border-block:1px solid #ddd4c9}}
+@media (min-width:780px){.home{height:calc(100svh - 56px);min-height:630px}}
+
 </style></head><body>
 
 <main id="root" tabindex="-1"></main>
 <dialog id="viewer" aria-label="查看详情"><button id="close" aria-label="关闭"></button><div id="view"></div></dialog><div role="status" id="toast" aria-live="polite"></div>
-<script>const A={"scarlet":"m/scarlet.webp","crane":"m/crane.webp","couture":"m/couture.webp","marsh":"m/marsh.webp","silk":"m/silk.webp","ear":"m/ear.webp","tide":"m/tide.webp","shell":"m/shell.webp","nova":"m/nova.webp","case":"m/case.webp","orion":"m/orion.webp","unworn":"m/unworn.webp","lyra":"m/lyra.webp","lyraplain":"m/lyraplain.webp","gate":"m/gate.webp","bamboo":"m/bamboo.webp","magnolia":"m/magnolia.webp","mountains":"m/mountains.webp","fan":"m/fan.webp","clouds":"m/clouds.webp","seal":"m/seal.webp","test":"m/test.webp","salon":"m/salon.webp","verre":"m/verre.webp","glace":"m/glace.webp","jardin":"m/jardin.webp","saphir":"m/saphir.webp","setter":"m/setter.webp","draft":"m/draft.webp","paris":"m/paris.webp","jadefull":"m/jadefull.webp","bluefull":"m/bluefull.webp","t-scarlet":"m/t-scarlet.webp","t-tide":"m/t-tide.webp","t-orion":"m/t-orion.webp","t-verre":"m/t-verre.webp","t-test":"m/t-test.webp","t-nova":"m/t-nova.webp","t-couture":"m/t-couture.webp","t-glace":"m/t-glace.webp","site":"m/site.png","star":"m/star.png","gardenFilm":"m/garden.mp4","flightFilm":"m/flight.mp4","tideFilm":"m/tide.mp4","long":"m/in-flight.jpg","scroll":"m/a-garden-to-wear.jpg"},IC={"maximize-2":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <polyline points=\"15 3 21 3 21 9\" /> <polyline points=\"9 21 3 21 3 15\" /> <line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\" /> <line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\" /> </svg> ","arrow-right":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" /> </svg> ","arrow-down":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M12 5v14\" /> <path d=\"m19 12-7 7-7-7\" /> </svg> ","chevron-left":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"m15 18-6-6 6-6\" /> </svg> ","share-2":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <circle cx=\"18\" cy=\"5\" r=\"3\" /> <circle cx=\"6\" cy=\"12\" r=\"3\" /> <circle cx=\"18\" cy=\"19\" r=\"3\" /> <line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\" /> <line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\" /> </svg> ","qr-code":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <rect width=\"5\" height=\"5\" x=\"3\" y=\"3\" rx=\"1\" /> <rect width=\"5\" height=\"5\" x=\"16\" y=\"3\" rx=\"1\" /> <rect width=\"5\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\" /> <path d=\"M21 16h-3a2 2 0 0 0-2 2v3\" /> <path d=\"M21 21v.01\" /> <path d=\"M12 7v3a2 2 0 0 1-2 2H7\" /> <path d=\"M3 12h.01\" /> <path d=\"M12 3h.01\" /> <path d=\"M12 16v.01\" /> <path d=\"M16 12h1\" /> <path d=\"M21 12v.01\" /> <path d=\"M12 21v-1\" /> </svg> ","images":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M18 22H4a2 2 0 0 1-2-2V6\" /> <path d=\"m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18\" /> <circle cx=\"12\" cy=\"8\" r=\"2\" /> <rect width=\"16\" height=\"16\" x=\"6\" y=\"2\" rx=\"2\" /> </svg> ","x":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" /> </svg> ","arrow-up-right":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M7 7h10v10\" /> <path d=\"M7 17 17 7\" /> </svg> ","chevron-right":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"m9 18 6-6-6-6\" /> </svg> ","download":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" /> <polyline points=\"7 10 12 15 17 10\" /> <line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\" /> </svg> ","play":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <polygon points=\"6 3 20 12 6 21 6 3\" /> </svg> ","heart":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" /> </svg> ","message-circle":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\" /> </svg> ","bookmark":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z\" /> </svg> ","volume-x":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <line x1=\"22\" x2=\"16\" y1=\"9\" y2=\"15\" /> <line x1=\"16\" x2=\"22\" y1=\"9\" y2=\"15\" /> </svg> ","camera":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z\" /> <circle cx=\"12\" cy=\"13\" r=\"3\" /> </svg> ","plus":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M5 12h14\" /> <path d=\"M12 5v14\" /> </svg> ","check":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M20 6 9 17l-5-5\" /> </svg> ","minus":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M5 12h14\" /> </svg> ","volume-2":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" /> </svg> ","loader":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M12 2v4\" /> <path d=\"m16.2 7.8 2.9-2.9\" /> <path d=\"M18 12h4\" /> <path d=\"m16.2 16.2 2.9 2.9\" /> <path d=\"M12 18v4\" /> <path d=\"m4.9 19.1 2.9-2.9\" /> <path d=\"M2 12h4\" /> <path d=\"m4.9 4.9 2.9 2.9\" /> </svg> ","book-open":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M12 7v14\" /> <path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\" /> </svg> ","scan-line":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M3 7V5a2 2 0 0 1 2-2h2\" /> <path d=\"M17 3h2a2 2 0 0 1 2 2v2\" /> <path d=\"M21 17v2a2 2 0 0 1-2 2h-2\" /> <path d=\"M7 21H5a2 2 0 0 1-2-2v-2\" /> <path d=\"M7 12h10\" /> </svg> "},SITE='https://shanghengwu63.github.io/zhiweiai-jewellery/',OFFLINE=false;</script>
+<script>const A={"ink":"m/ink.webp","inkplain":"m/inkplain.webp","koi":"m/koi.webp","charm":"m/charm.webp","pair":"m/pair.webp","plume":"m/plume.webp","plumeworn":"m/plumeworn.webp","fold":"m/fold.webp","foldworn":"m/foldworn.webp","racer":"m/racer.webp","racerplain":"m/racerplain.webp","fin":"m/fin.webp","palace":"m/palace.webp","palaceplain":"m/palaceplain.webp","flightend":"m/flightend.webp","swallow":"m/swallow.webp","t-fold":"m/t-fold.webp","t-plume":"m/t-plume.webp","t-swallow":"m/t-swallow.webp","t-fin":"m/t-fin.webp","t-lyra":"m/t-lyra.webp","scarlet":"m/scarlet.webp","crane":"m/crane.webp","couture":"m/couture.webp","marsh":"m/marsh.webp","silk":"m/silk.webp","ear":"m/ear.webp","tide":"m/tide.webp","shell":"m/shell.webp","nova":"m/nova.webp","case":"m/case.webp","orion":"m/orion.webp","unworn":"m/unworn.webp","lyra":"m/lyra.webp","lyraplain":"m/lyraplain.webp","gate":"m/gate.webp","bamboo":"m/bamboo.webp","magnolia":"m/magnolia.webp","mountains":"m/mountains.webp","fan":"m/fan.webp","clouds":"m/clouds.webp","seal":"m/seal.webp","test":"m/test.webp","salon":"m/salon.webp","verre":"m/verre.webp","glace":"m/glace.webp","jardin":"m/jardin.webp","saphir":"m/saphir.webp","setter":"m/setter.webp","draft":"m/draft.webp","paris":"m/paris.webp","jadefull":"m/jadefull.webp","bluefull":"m/bluefull.webp","t-scarlet":"m/t-scarlet.webp","t-tide":"m/t-tide.webp","t-orion":"m/t-orion.webp","t-verre":"m/t-verre.webp","t-test":"m/t-test.webp","t-nova":"m/t-nova.webp","t-couture":"m/t-couture.webp","t-glace":"m/t-glace.webp","codepalace":"m/codepalace.png","codewuxia":"m/codewuxia.png","codespeed":"m/codespeed.png","neural":"m/search.js","model":"m/shape.js","site":"m/site.png","star":"m/star.png","gardenFilm":"m/garden.mp4","flightFilm":"m/flight.mp4","tideFilm":"m/tide.mp4","long":"m/in-flight.jpg","scroll":"m/a-garden-to-wear.jpg"},IC={"maximize-2":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <polyline points=\"15 3 21 3 21 9\" /> <polyline points=\"9 21 3 21 3 15\" /> <line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\" /> <line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\" /> </svg> ","arrow-right":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" /> </svg> ","arrow-down":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M12 5v14\" /> <path d=\"m19 12-7 7-7-7\" /> </svg> ","chevron-left":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"m15 18-6-6 6-6\" /> </svg> ","share-2":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <circle cx=\"18\" cy=\"5\" r=\"3\" /> <circle cx=\"6\" cy=\"12\" r=\"3\" /> <circle cx=\"18\" cy=\"19\" r=\"3\" /> <line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\" /> <line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\" /> </svg> ","qr-code":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <rect width=\"5\" height=\"5\" x=\"3\" y=\"3\" rx=\"1\" /> <rect width=\"5\" height=\"5\" x=\"16\" y=\"3\" rx=\"1\" /> <rect width=\"5\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\" /> <path d=\"M21 16h-3a2 2 0 0 0-2 2v3\" /> <path d=\"M21 21v.01\" /> <path d=\"M12 7v3a2 2 0 0 1-2 2H7\" /> <path d=\"M3 12h.01\" /> <path d=\"M12 3h.01\" /> <path d=\"M12 16v.01\" /> <path d=\"M16 12h1\" /> <path d=\"M21 12v.01\" /> <path d=\"M12 21v-1\" /> </svg> ","images":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M18 22H4a2 2 0 0 1-2-2V6\" /> <path d=\"m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18\" /> <circle cx=\"12\" cy=\"8\" r=\"2\" /> <rect width=\"16\" height=\"16\" x=\"6\" y=\"2\" rx=\"2\" /> </svg> ","x":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" /> </svg> ","arrow-up-right":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M7 7h10v10\" /> <path d=\"M7 17 17 7\" /> </svg> ","chevron-right":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"m9 18 6-6-6-6\" /> </svg> ","download":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" /> <polyline points=\"7 10 12 15 17 10\" /> <line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\" /> </svg> ","play":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <polygon points=\"6 3 20 12 6 21 6 3\" /> </svg> ","heart":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" /> </svg> ","message-circle":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\" /> </svg> ","bookmark":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z\" /> </svg> ","volume-x":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <line x1=\"22\" x2=\"16\" y1=\"9\" y2=\"15\" /> <line x1=\"16\" x2=\"22\" y1=\"9\" y2=\"15\" /> </svg> ","camera":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z\" /> <circle cx=\"12\" cy=\"13\" r=\"3\" /> </svg> ","plus":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M5 12h14\" /> <path d=\"M12 5v14\" /> </svg> ","check":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M20 6 9 17l-5-5\" /> </svg> ","minus":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M5 12h14\" /> </svg> ","volume-2":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" /> </svg> ","loader":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M12 2v4\" /> <path d=\"m16.2 7.8 2.9-2.9\" /> <path d=\"M18 12h4\" /> <path d=\"m16.2 16.2 2.9 2.9\" /> <path d=\"M12 18v4\" /> <path d=\"m4.9 19.1 2.9-2.9\" /> <path d=\"M2 12h4\" /> <path d=\"m4.9 4.9 2.9 2.9\" /> </svg> ","book-open":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M12 7v14\" /> <path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\" /> </svg> ","scan-line":"<!-- @license lucide-static v0.468.0 - ISC --> <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M3 7V5a2 2 0 0 1 2-2h2\" /> <path d=\"M17 3h2a2 2 0 0 1 2 2v2\" /> <path d=\"M21 17v2a2 2 0 0 1-2 2h-2\" /> <path d=\"M7 21H5a2 2 0 0 1-2-2v-2\" /> <path d=\"M7 12h10\" /> </svg> "},SITE='https://shanghengwu63.github.io/zhiweiai-jewellery/',OFFLINE=false;</script>
 <script>'use strict';
 const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>Array.from(p.querySelectorAll(s));
 const root=$('#root'),viewer=$('#viewer'),view=$('#view');
 const works=[
  ['world','文化出海','鹤信','In Flight','查看海外特辑','scarlet','scarlet'],
  ['channel','渠道获客','潮汐','Marée','看 AI 短片与获客矩阵','ear','tide'],
- ['ip','游戏 IP','星轨','Astral Orbit','看角色与同款胸针','orion','orion'],
- ['custom','高级定制','镜湖','Reflet','进入试戴与定制','verre','verre'],
+ ['ip','游戏 IP','星轨','Astral Orbit','看四种游戏与同款首饰','lyra','lyra'],
+ ['necklace','高级定制','凤翎','Aile','看五种定制与试戴','plume','plume'],
  ['verify','正品查验','单件档案','Provenance','查看交易与核验','test','test']
 ];
-const labels={lyra:'星图师知微佩戴星轨胸针',lyraplain:'星图师知微',gate:'Moon Gate · White nephrite pendant',bamboo:'Two Stems · Green jadeite earrings',magnolia:'First Blossom · Lavender jadeite brooch',mountains:'A River Runs Through · Nephrite bangle',fan:'A Fold of Gold · Folding fan brooch',clouds:'Cloud Letter · Cloisonné necklace',scarlet:'鹤信 · 丹顶鹤胸针',crane:'鹤信 · 珠母贝羽翼细节',marsh:'飞越冬日湿地的丹顶鹤',silk:'绣绷上的丹顶鹤',couture:'鹤信 · 黑色礼服佩戴',tide:'潮汐 · 巴洛克珍珠耳坠',shell:'潮汐 · 贝壳与金线',ear:'潮汐 · 侧面佩戴',orion:'观星师闻澈佩戴星轨胸针',unworn:'观星师闻澈',nova:'星轨 · 蓝宝石胸针',case:'星轨 · 首饰礼盒',verre:'镜湖 · 祖母绿黄金款',glace:'镜湖 · 蓝宝石铂金款',saphir:'镜湖 · 蓝宝石上手效果',jardin:'镜湖 · 上手效果',draft:'镜湖 · 水粉手绘与结构图',paris:'法式珠宝设计工坊',setter:'镜湖 · 镶嵌细节',test:'显微镜下的蓝宝石',seal:'星轨 · 随件资料',salon:'珠宝选样洽谈',jadefull:'金色镜湖戒面',bluefull:'蓝色镜湖戒面',site:'扫码打开智为爱珠宝展厅',star:'扫码体验星轨胸针',long:'In Flight 英文长卷'};
+const labels={...{"ink": "剑客江照与金尾白玉佩", "inkplain": "江照", "koi": "渡川白玉佩", "charm": "金鲤手绳", "pair": "星轨双坠", "plume": "凤翎红宝石项链", "plumeworn": "凤翎佩戴效果", "fold": "听竹翡翠手镯", "foldworn": "听竹佩戴效果", "racer": "竞速飞行员凛", "racerplain": "飞行员凛", "fin": "弧光欧泊耳夹", "palace": "掌书记沈翎与燕簪", "palaceplain": "掌书记沈翎", "flightend": "青燕项坠", "swallow": "燕归珐琅簪", "codepalace": "扫码前往对应衣橱", "codewuxia": "扫码前往对应衣橱", "codespeed": "扫码前往对应衣橱"},lyra:'星图师知微佩戴星轨胸针',lyraplain:'星图师知微',gate:'Moon Gate · White nephrite pendant',bamboo:'Two Stems · Green jadeite earrings',magnolia:'First Blossom · Lavender jadeite brooch',mountains:'A River Runs Through · Nephrite bangle',fan:'A Fold of Gold · Folding fan brooch',clouds:'Cloud Letter · Cloisonné necklace',scarlet:'鹤信 · 丹顶鹤胸针',crane:'鹤信 · 珠母贝羽翼细节',marsh:'飞越冬日湿地的丹顶鹤',silk:'绣绷上的丹顶鹤',couture:'鹤信 · 黑色礼服佩戴',tide:'潮汐 · 巴洛克珍珠耳坠',shell:'潮汐 · 贝壳与金线',ear:'潮汐 · 侧面佩戴',orion:'观星师闻澈佩戴星轨胸针',unworn:'观星师闻澈',nova:'星轨 · 蓝宝石胸针',case:'星轨 · 首饰礼盒',verre:'镜湖 · 祖母绿黄金款',glace:'镜湖 · 蓝宝石铂金款',saphir:'镜湖 · 蓝宝石上手效果',jardin:'镜湖 · 上手效果',draft:'镜湖 · 水粉手绘与结构图',paris:'法式珠宝设计工坊',setter:'镜湖 · 镶嵌细节',test:'显微镜下的蓝宝石',seal:'星轨 · 随件资料',salon:'珠宝选样洽谈',jadefull:'金色镜湖戒面',bluefull:'蓝色镜湖戒面',site:'扫码打开智为爱珠宝展厅',star:'扫码体验星轨胸针',long:'In Flight 英文长卷'};
 const ic=k=>IC[k]||'', img=(k,c='',load='lazy')=>`<img src="${A[k]}" alt="${labels[k.replace('t-','')]||''}" class="${c}" loading="${load}" decoding="async">`;
 const act=(k,t,c='')=>`<button type="button" class="${c}" data-act="${k}">${t}</button>`;
 const photo=(k,c='',load='lazy')=>`<button type="button" class="photo ${c}" data-pic="${k}" aria-label="放大查看${labels[k]}">${img(k,'',load)}<span>${ic('maximize-2')}</span></button>`;
@@ -159,14 +237,14 @@ function zoom(k){popup(`<div class="photoView">${img(k,'','eager')}<p>${labels[k
 async function copyText(s){try{await navigator.clipboard.writeText(s);tell(current==='world'||current==='collection'?'Copied':'已复制')}catch{const ta=document.createElement('textarea');ta.value=s;ta.readOnly=true;(viewer.open?view:root).append(ta);ta.select();let ok=false;try{ok=document.execCommand('copy')}catch{}if(ok)tell(current==='world'||current==='collection'?'Copied':'已复制');else{popup('<div class="sheet"><h3>长按复制</h3><textarea readonly rows="6"></textarea></div>');$('textarea',view).value=s}ta.remove()}}
 function share(t=document.title,link=SITE+location.hash){if(navigator.share){navigator.share({title:t,url:link}).catch(e=>{if(e.name!=='AbortError')copyText(link)})}else copyText(link)}
 function qr(){popup(`<div class="sheet qr"><h2>智为爱<span>AI × 珠宝</span></h2>${img('site','','eager')}<p>扫码进入珠宝展厅</p>${act('copy-link','复制展厅链接','solid')}</div>`)}
-function gallery(){popup(`<div class="sheet"><h2>作品图册</h2><div class="savedList">${[["world","鹤信 · In Flight"],["collection","A Garden to Wear"],["channel","潮汐 · Marée"]].filter(([id])=>local(id+"save")==="1").map(([id,t])=>go(id,"已收藏　"+t)).join("")}</div><div class="gallery">${['scarlet','couture','marsh','silk','crane','gate','bamboo','magnolia','mountains','fan','clouds','ear','tide','shell','lyra','orion','nova','case','verre','glace','jardin','saphir','draft','paris','setter','test','seal','salon'].map(k=>photo(k)).join('')}</div></div>`,'album')}
+function gallery(){popup(`<div class="sheet"><h2>作品图册</h2><div class="savedList">${[["world","鹤信 · In Flight"],["collection","A Garden to Wear"],["channel","潮汐 · Marée"]].filter(([id])=>local(id+"save")==="1").map(([id,t])=>go(id,"已收藏　"+t)).join("")}</div><div class="gallery">${['scarlet','couture','marsh','silk','crane','gate','bamboo','magnolia','mountains','fan','clouds','ear','tide','shell','lyra','orion','nova','case','pair','palace','swallow','flightend','ink','koi','charm','racer','fin','plume','plumeworn','fold','foldworn','verre','glace','jardin','saphir','draft','paris','setter','test','seal','salon'].map(k=>photo(k)).join('')}</div></div>`,'album')}
 function home(){
  return `<div class="home">
  <div id="cover"><div class="head"><strong>智为爱</strong><span>AI × 珠宝</span>${act("qr",ic("qr-code")+"<span class=\"sr-only\">展厅二维码</span>","fastqr")}<a href="#partners">合作洽谈 ${ic('arrow-up-right')}</a></div>
  <div id="hero"></div><div class="arrows">${act('prev','<span class="sr-only">上一件</span>'+ic('chevron-left'))}${act('next','<span class="sr-only">下一件</span>'+ic('chevron-right'))}</div></div>
  <nav class="index" aria-label="展厅作品">${works.map(([k,t,,,,,pic],i)=>`<a href="#${k}"><div>${img('t-'+pic,'','eager')}</div><b>${t}</b></a>`).join('')}</nav>
- </div><div class="utility">${qrLink()}${act('gallery',ic('images')+'作品图册','textbutton')}${OFFLINE?'':act('store',ic('download')+'离线保存','textbutton store')}</div>
- <div class="saves">${OFFLINE?"":`<a class="textbutton" href="m/lookbook.pdf" target="_blank" rel="noopener">${ic("book-open")}手机画册 PDF</a><a class="textbutton" href="m/booth.jpg" target="_blank" rel="noopener">${ic("scan-line")}保存展会海报</a>`}</div><div class="gardenLink"><a href="#collection">${img('gate')}<span lang="en"><i>A Garden to Wear</i><small>玉石与东方意象 · 英文特辑 ${ic('arrow-right')}</small></span></a></div><div class="intro wrap"><div><h2>从一件珠宝开始</h2><p>展厅收录智为爱的 AI 珠宝设计与选材提案。我们和源头工厂、授权品牌一起，用短片、社群和海外内容找到新客，用游戏同款与私人定制开发高客单产品。</p>${go('partners','查看合作方式')}</div>${photo('salon')}</div><footer><small>上海智为爱文化科技有限公司</small></footer>`
+ </div><div class="quickLab">${go("lab","AI 看图找款","textbutton")}${go("twin","3D 调款","textbutton")}${go("selection","玩家选款","textbutton")}</div><div class="utility">${qrLink()}${act('gallery',ic('images')+'作品图册','textbutton')}${OFFLINE?'':act('store',ic('download')+'离线保存','textbutton store')}</div>
+ <div class="saves">${OFFLINE?"":`<a class="textbutton" href="m/lookbook.pdf" target="_blank" rel="noopener">${ic("book-open")}手机画册 PDF</a><a class="textbutton" href="m/booth.jpg" target="_blank" rel="noopener">${ic("scan-line")}保存展会海报</a>`}</div><div class="gardenLink"><a href="#collection">${img('gate')}<span lang="en"><i>A Garden to Wear</i><small>玉石与东方意象 · 英文特辑 ${ic('arrow-right')}</small></span></a></div><a class="scenePromo" href="#scene">${img("palace")}<div><small>互动影游　/　燕归</small><h2>今夜，燕子落在哪里？</h2><span>选一个结局 ${ic("arrow-right")}</span></div></a><div class="intro wrap"><div><h2>从一件珠宝开始</h2><p>展厅收录智为爱的 AI 珠宝设计与选材提案。我们和源头工厂、授权品牌一起，用短片、社群和海外内容找到新客，用游戏同款与私人定制开发高客单产品。</p>${go('partners','查看合作方式')}</div>${photo('salon')}</div><footer><small>上海智为爱文化科技有限公司</small></footer>`
 }
 function hero(n,animate=true){
  sel=(n+works.length)%works.length;
@@ -187,7 +265,7 @@ function reel(k){
  return `<section class="reel ${g?'jadeReel':en?'tt':'dy'}" lang="${en?'en':'zh'}"><video playsinline webkit-playsinline x5-playsinline muted preload="none" poster="${A[poster]}" data-file="${k}" loop aria-label="${g?'A Garden to Wear · 15 sec':en?'In Flight · 15 sec':'潮汐 · 15 秒'}"></video>
  <div class="fadeV"></div><div class="feedbar">${en?'Following &nbsp; <strong>For You</strong>':'关注　 <strong>推荐</strong>'} </div>
  <button data-act="play" id="play" aria-label="${en?'Play or pause':'播放或暂停'}"><span>${ic('play')}</span></button>
- <div class="actions">${img(g?'magnolia':en?'t-scarlet':'t-tide','','eager')}${act('like',ic('heart')+'<small>'+(en?'Like':'喜欢')+'</small>')}${act('chat',ic('message-circle')+'<small>'+(en?'Details':'咨询')+'</small>')}${act('save',ic('bookmark')+'<small>'+(en?'Save':'收藏')+'</small>')}${act('vshare',ic('share-2')+'<small>'+(en?'Share':'分享')+'</small>')}</div>
+ <small class="sim">${en?"Sample engagement":"互动演示"}</small><div class="actions">${img(g?'magnolia':en?'t-scarlet':'t-tide','','eager')}${act('like',ic('heart')+'<small>'+(en?'Like':'喜欢')+'</small>')}${act('chat',ic('message-circle')+'<small>'+(en?'Details':'咨询')+'</small>')}${act('save',ic('bookmark')+'<small>'+(en?'Save':'收藏')+'</small>')}${act('vshare',ic('share-2')+'<small>'+(en?'Share':'分享')+'</small>')}</div>
  <div class="vtype">${g?skip('gardenPage','Explore all six pieces','shop'):en?skip('editorial','Explore the brooch','shop'):skip('matrix','查看获客矩阵','shop')}<b>${en?'ZHIWEIAI':'智为爱珠宝'}</b><p>${g?'Four shades of jade, one garden.<br>#Jade &nbsp;#ChineseDesign':en?'From a red thread to a ruby crown.<br>#ChineseArt &nbsp;#HighJewellery':'把一朵浪，戴在耳边。<br>#巴洛克珍珠　#耳饰搭配'}</p>
  ${act('music',ic('volume-x')+(g?'Original sound · A Garden to Wear':en?'Original sound · In Flight':'原声 · 潮汐'),'music')}</div>
  <div class="progress"><i></i></div></section>`
@@ -196,7 +274,7 @@ const local=(k,v)=>{try{if(v===undefined)return localStorage.getItem('zw_jewel_'
 function feedBind(){
  const v=$('video');if(!v)return;let pauseByScroll=false;
  for(let k of ['like','save']){$('[data-act="'+k+'"]').setAttribute('aria-pressed',local(current+k)==='1')}
- v.ontimeupdate=()=>$('.progress i')?.style.setProperty('width',100*(v.currentTime/(v.duration||15))+'%');
+ counters();v.ontimeupdate=()=>$('.progress i')?.style.setProperty('width',100*(v.currentTime/(v.duration||15))+'%');
  v.onplaying=()=>{$('#play')?.classList.add('playing');if($('.music'))$('.music').innerHTML=ic(v.muted?'volume-x':'volume-2')+(current==='collection'?'Original sound · A Garden to Wear':current==='world'?'Original sound · In Flight':'原声 · 潮汐')};
  v.onpause=()=>$('#play')?.classList.remove('playing');
  let io=new IntersectionObserver(a=>{if(!a[0].isIntersecting&&!v.paused){pauseByScroll=true;v.pause()}else if(a[0].isIntersecting&&pauseByScroll){pauseByScroll=false;v.play().catch(()=>{})}},{threshold:0.12});
@@ -206,7 +284,7 @@ function playback(sound=false){
  let v=$('video');if(!v)return;
  if(sound){v.muted=!v.muted;$('.music').innerHTML=ic(v.muted?'volume-x':'volume-2')+(current==='collection'?'Original sound · A Garden to Wear':current==='world'?'Original sound · In Flight':'原声 · 潮汐')}
  if(!v.getAttribute('src'))v.src=A[v.dataset.file+'Film'];
- if(v.paused)v.play().catch(()=>{tell(current==='world'?'Tap to play again':'轻点画面重新播放')});else if(!sound)v.pause()
+ if(v.paused)v.play().catch(()=>{tell(current!=='channel'?'Tap to play again':'轻点画面重新播放')});else if(!sound)v.pause()
 }
 function campaignActions(isEn){
  let en=isEn!=='tide';return `<div class="flinks">${act('play',ic('play')+(en?'Play film':'播放 AI 短片'),'textbutton')}<a class="textbutton" href="${A[isEn+'Film']}" download="${isEn==='garden'?'A-Garden-to-Wear':en?'In-Flight':'潮汐'}.mp4">${ic('download')}${en?'Save film':'保存视频'}</a></div>`
@@ -233,38 +311,6 @@ ${enquire('couture')}　${go('collection','The Jade Edit')}</div></div>
 <section class="ending"><b>ZW</b><h3>For all the years<br><i>ahead.</i></h3><div class="running">ZHIWEIAI <span>THE CRANE BROOCH</span></div></section></article></div>
 <div class="endRow wrap"><a class="link" href="${A.long}" download="In-Flight.jpg">Save the full story ${ic('download')}</a>${act('inquire','Enquire '+ic('arrow-up-right'),'link')}</div>
 ${endEn('collection','A Garden to Wear · Six designs')}`
-}
-function ip(){return topbar('游戏 IP · 数字孪生')+`<section class="midnight"><div class="duo">
-<div class="cast" id="heroCast"></div>
-<div class="orb"><div>${castMenu()}<h2 id="castName"></h2><p id="castLine"></p>${go('wear','领取同款，给角色戴上','solid')}</div>
-<div class="productPair">${photo('nova')+photo('case')}</div><p class="fine">八芒星轮廓、斜置金轨和蓝宝石选材，从角色立绘延伸到胸针与收藏礼盒。</p></div></div></section>
-<section class="wrap space"><h2>从实物回到游戏</h2><p>买家打开礼盒，扫描随件码。领取同款装饰后，就能在角色衣橱里让知微或闻澈佩戴，也能随时取下。</p>
-<div class="pass"><div>${img('star')}<small>星轨 · 领取体验码</small></div><section><h3>扫描随件码</h3><p>星轨系列 · 体验件 001<br>也可以在当前手机上直接打开衣橱。</p>${go('wear','打开角色衣橱')}</section></div>
-<div class="lines"><div><b>IP 联名</b><span>智为爱协调角色授权、美术监修和游戏权益，工厂按确认稿打样。</span></div>
-<div><b>一物一码</b><span>发行方案为每件实物分配独立编号。买家验证领取码，绑定游戏账号，领取一次对应装饰。</span></div>
-<div><b>区块链存证</b><span>技术方案将发行批次、单件编号与领取记录的摘要上链。游戏端管理装饰发放和退换回收。</span></div></div>
-<div class="journey"><div><b>实物</b><span>独立编号<br>绑定领取码</span></div>${ic("arrow-right")}<div><b>存证</b><span>核验批次<br>记录摘要</span></div>${ic("arrow-right")}<div><b>游戏</b><span>账号领取<br>衣橱佩戴</span></div></div><p>同一套角色设计可以做成常规款、宝石定制款和成套礼盒。材质、工时与附带权益分别报价。</p>
-</section>${next(3)}`}
-let chosenCast=0
-const castMenu=()=>seg('cast',['星图师 · 知微','观星师 · 闻澈'],chosenCast,'选择游戏角色')
-const nightCast=[
- ['知微','星图师知微','lyra','lyraplain','她画下了归途','知微把两个人的航线画在同一张星图上。两线相交的地方，她画了一颗八芒星，后来成了两枚相同的胸针。'],
- ['闻澈','观星师闻澈','orion','unworn','他把北辰留给了你','远航前，闻澈留下一封信。“看见我衣领上的星星了吗？它和你手里那枚，指向同一片夜空。”']
-];
-function wear(){return topbar('星轨衣橱','ip','星轨')+`<div class="wardrobe"><div class="portrait"></div><div class="wearCtl">
- ${castMenu()}<h2>星轨胸针</h2><p id="wstatus" aria-live="polite"></p>${act('wear','领取数字同款','solid')}${act('reset','重新体验','textbutton')}</div></div>`}
-function drawCast(){
- let [name,desc,ph,empty,title,line]=nightCast[state.cast]
- if(current==='ip'){
-  $('#heroCast').innerHTML=photo(ph,'','eager')+`<div><h1>星轨 <em>Astral Orbit</em></h1><p>${desc}</p></div>`;$('#castName').textContent=title;$('#castLine').textContent=line
- }else{
-  $('.portrait').innerHTML=img(empty,'','eager')+img(ph,'dressed','eager')+`<div class="badge">${img('t-nova')}<div>${name} <small>星轨 · Astral Orbit</small></div></div>`
-  drawWear()
- }
-}
-function drawWear(){
- let i=state.phase,name=nightCast[state.cast][0];$('.portrait').classList.toggle('equipped',i===2);$('#wstatus').innerText=['星轨 001 · 一物一码领取体验','体验码已核对，胸针已放入当前衣橱',name+'已佩戴「星轨」'][i];
- $('[data-act="wear"]').innerHTML=['领取数字同款','给'+name+'戴上','取下胸针'][i]+ic(i===2?'minus':'arrow-right');$('[data-act="reset"]').style.visibility=i?'visible':'hidden'
 }
 
 
@@ -302,7 +348,7 @@ function chat(i){
 
 
 const styles=['祖母绿 · 黄金','蓝宝石 · 铂金'],lights=['窗前日光','晚宴暖光','展柜冷光'];
-function custom(){return topbar('高级定制')+`<section class="studio wrap">
+function custom(){return topbar('高级定制')+designNav()+`<section class="studio wrap">
 <div class="try"><div class="fit" id="fit"></div><div class="toolbelt">${seg('views',['看款','上手效果','照片试戴'],0,'查看方式')}</div>
 <input type="file" accept="image/*" id="pick" hidden>
 <div id="adjust" hidden><p class="fine">将戒面拖到一根手指中央，调到两端刚好贴合指宽。照片仅在当前设备使用。</p><label>大小<input aria-label="戒面大小" id="size" type="range" min="4" max="70" value="16"></label><label>旋转<input aria-label="戒面角度" id="angle" type="range" min="-180" max="180" value="0"></label>
@@ -310,7 +356,7 @@ function custom(){return topbar('高级定制')+`<section class="studio wrap">
 <div class="options"><h1>镜湖 <em>Reflet</em></h1><p>八角包镶沿着主石的阶梯切面收边。轻点配色和光线看变化，也可以在手部照片上叠戴。</p>
 <h3>AI 设计选款 · 两种配色</h3>${seg('styles',styles,0,'选择款式')}<h3>试戴光线</h3>${seg('lights',lights,0,'选择光线')}
 ${act('try',ic('camera')+'用我的照片试戴','solid')}
-${skip('bespoke','个性化定制','outline')}${skip('designer','设计师与工坊')}</div></section>
+${skip('bespoke','个性化定制','outline')}${go('twin','3D 调款')}　${go('lab','AI 看图找款')}<br>${skip('designer','设计师与工坊')}</div></section>
 <div class="atelier" id="designer"><section class="wrap detail"><div class="studioArt">${photo('paris')}${photo('draft')}</div><div>
 <h2>法国设计师精修</h2><em>Le gouaché</em><p>先用 AI 比较两种配色，再由珠宝设计师用水粉画出主石的明暗、包边的转角和侧钻。正面看比例，侧面看戒托离手指有多高。</p>
 <p>智为爱负责创意和设计沟通。工厂拿到定稿后，按实际裸石的尺寸复核结构、金重和镶嵌难度。</p></div></section></div>
@@ -362,7 +408,7 @@ function verify(){return topbar('正品查验')+`<div class="coverCheck">${img('
 <div class="checking"><h3>线上交易查验清单</h3><p>卖家将选定的珠宝交到查验环节。核对来源、检测报告和实物后，再寄给买家。</p>
 ${checks.map(([t,d,items],i)=>`<details ${i===0?'open':''}><summary>${t}${ic('plus')}</summary><p>${d}</p><ul>${items.map(s=>`<li>${s}</li>`).join('')}</ul></details>`).join('')}
 </div></div></section>
-<section class="ext"><div class="wrap"><h2>公开查询入口</h2><p>协会会员信息用于核对商家身份。珠宝材质与处理情况，查看出具机构对该件实物的检测结论。</p>
+<div class="salonNext">${go("twin","看一枚戒指的数字档案")}</div><section class="ext"><div class="wrap"><h2>公开查询入口</h2><p>协会会员信息用于核对商家身份。珠宝材质与处理情况，查看出具机构对该件实物的检测结论。</p>
 <a href="https://www.jewellery.org.cn/" target="_blank" rel="noopener noreferrer">中宝协 · 协会会员查询 ${ic('arrow-up-right')}</a>
 <a href="https://www.ngtc.com.cn/" target="_blank" rel="noopener noreferrer">珠宝国检 · 检测证书与报告查询 ${ic('arrow-up-right')}</a></div></section>${footer()}`}
 const partnerTypes=[
@@ -374,7 +420,7 @@ function partners(){return topbar('合作洽谈')+`<section class="invite"><div>
 <section class="wrap space terms"><div><h2>我们负责什么</h2>
 <div class="lines"><div><b>找新客</b><span>AI 短片、图文投放、微信社群与英文内容。按渠道记录询款和成交，复盘后再增加投放。</span></div>
 <div><b>做高客单</b><span>智为爱负责 IP 对接、数字权益和设计师沟通，按主石与工艺细分版本。贵方把关用料和成品。</span></div>
-<div><b>交付保障</b><span>共同确认检测安排、交付标准、收款开票与售后责任，再启动首单。</span></div></div>${qrLink()}</div>
+<div><b>交付保障</b><span>共同确认检测安排、交付标准、收款开票与售后责任，再启动首单。</span></div></div>${go("selection","年轻玩家选款参考")}<br>${qrLink()}</div>
 <div><h2>先谈哪一款</h2>${seg('types',['源头工厂','授权品牌'],0,'合作身份')}<div id="terms">${terms(0)}</div>
 <label>主营品类<select id="category">${['黄金及贵金属','珍珠','翡翠玉石','彩色宝石','钻石','设计师珠宝','其他珠宝'].map(k=>'<option>'+k+'</option>').join('')}</select></label>
 <label>想一起做的款式<input id="product" placeholder="写一款名称或货号" maxlength="70"></label>
@@ -420,6 +466,224 @@ function collection(){
 
 
 
+const series=[
+ {page:'ip',title:'星轨',world:'星海恋曲',en:'Astral Orbit',item:'星轨胸针',short:'胸针',code:'AS-001',kind:'恋爱养成',photos:['nova','pair'],caption:'角色的八芒星胸针，缩成两枚锁骨坠。两个人各戴一颗，星轨上的金点恰好相对。',version:'系列款做小尺寸银质双坠，纪念款保留蓝宝石胸针。可在背面刻相遇日期。',buyer:'喜欢角色同款，又希望上班也能戴的玩家。',aim:'先做双坠',cast:[['知微','星图师知微','lyra','lyraplain','她画下了归途','知微把两个人的航线画在同一张星图上。两线相交的地方，她画了一颗八芒星，后来成了两枚相同的胸针。'],['闻澈','观星师闻澈','orion','unworn','他把北辰留给了你','远航前，闻澈留下一封信。“看见我衣领上的星星了吗？它和你手里那枚，指向同一片夜空。”']]},
+ {page:'palace',title:'燕归',world:'金阙夜书',en:'The Blue Letter',item:'衔珠燕簪',short:'燕簪',code:'YN-001',kind:'互动影游',photos:['swallow','flightend'],caption:'取下簪首，穿过藏在燕翼背面的吊环。同一只衔珠燕，白天是项坠，盘发时又能作簪。',version:'先以银胎珐琅做两用款，打样时试簪首的锁扣、发髻受力和项坠平衡。',buyer:'喜欢古装剧情、参加汉服活动，也有日常通勤需求的玩家。',aim:'选一个结局',cast:[['沈翎','掌书记沈翎','palace','palaceplain','今夜，燕子落在哪里？','宫门将闭。留在案头的密信只说，持燕者可见故人。沈翎认出那枚衔珠燕的背面，藏着第二个扣环。']]},
+ {page:'wuxia',title:'渡川',world:'折剑入江',en:'River Oath',item:'金尾白玉佩',short:'玉佩',code:'DC-001',kind:'水墨武侠',photos:['koi','charm'],caption:'金尾白鲤在衣领下逆流。换成黑绳上的一枚金珠，仍能辨认出分叉的鱼尾和一点朱红。',version:'手绳先做小尺寸金鲤，玉佩按玉料另行报价。先核鱼尾圆角和绳孔磨损。',buyer:'偏爱克制国风、想把角色信物戴在腕间的玩家。',aim:'试戴白玉佩',cast:[['江照','渡口剑客江照','ink','inkplain','渡船只认这尾鲤','当年江照以佩为信，许下重逢之约。十年后她再来，江上已无旧船，一面鱼尾形的帆却转过了山口。']]},
+ {page:'speed',title:'弧光',world:'零界竞速',en:'Afterburn',item:'弧光欧泊耳骨夹',short:'耳夹',code:'AG-001',kind:'科幻竞速',photos:['fin','racer'],caption:'把赛车尾翼的三道弧线收在耳骨上。欧泊嵌在两道弧线之间，转头时让蓝与绿轮流出现。',version:'先用轻质金属验证夹持与重心，再按耳形选配夹口，最后定欧泊的弧度与花色。',buyer:'喜欢机能穿搭、演出和耳部叠戴的玩家。',aim:'试戴弧光',cast:[['凛','竞速飞行员凛','racer','racerplain','第一圈，留给领航员','凛沿着最后一段高架加速。耳边这道弧线取自她和领航员一起画下的第一张赛道图。']]}
+]
+let chosenCast=0
+const realm=()=>series.find(g=>current===g.page||current==='wear-'+g.page)||series[0]
+const ward=g=>g===series[0]?'wear':'wear-'+g.page
+const wardrobeOpen=()=>current.startsWith('wear')
+function genre(g,w=false){return `<nav class="genre" aria-label="切换游戏类型">${series.map(s=>`<a href="#${w?ward(s):s.page}" ${s===g?'aria-current="page"':''}>${s.kind}</a>`).join('')}</nav>`}
+function castMenu(g){return g.cast.length>1?seg('cast',['星图师 · 知微','观星师 · 闻澈'],chosenCast,'选择游戏角色'):''}
+function ip(){
+ const g=realm(),pal=g.page==='palace'
+ return topbar('游戏 IP · 数字孪生')+genre(g)+`<section class="midnight scene-${g.page}"><div class="duo">
+ <div class="cast" id="heroCast"></div>
+ <div class="orb"><div>${castMenu(g)}<h2 id="castName"></h2><p id="castLine"></p>${go(pal?'scene':ward(g),pal?'替沈翎做选择':'领取同款，给角色戴上','solid')}</div>
+ <div class="productPair">${g.photos.map(k=>photo(k)).join('')}</div><p class="fine">${g.caption}</p></div></div></section>
+ <section class="wrap space gamePass"><h2>从实物回到游戏</h2><p>${g.version}</p>
+ <div class="pass"><div>${img(g.page==='ip'?'star':'code'+g.page)}<small>${g.title} · 领取体验码</small></div><section><h3>扫描随件码</h3><p>${g.item} · ${g.code}<br>直接用这部手机也能试。</p>${go(ward(g),'打开角色衣橱')}</section></div>
+ <div class="lines"><div><b>IP 联名</b><span>智为爱协调授权与美术监修。工厂把关材料、强度和小批量工艺。</span></div>
+ <div><b>一物一码</b><span>发行时给每件首饰独立编号，买家用随件码绑定游戏账号，领取同款装饰。</span></div>
+ <div><b>区块链存证</b><span>发行方案把批次、编号和领取记录的摘要上链。游戏端处理佩戴、转赠限制和退换回收。</span></div></div>
+ <div class="journey"><div><b>实物</b><span>编号与随件码</span></div>${ic('arrow-right')}<div><b>核验</b><span>批次与授权</span></div>${ic('arrow-right')}<div><b>游戏</b><span>同款进衣橱</span></div></div>
+ ${go('selection','看看年轻玩家会买什么')}</section>${next(3)}`
+}
+function wear(){let g=realm();return topbar(g.title+'衣橱',g.page,g.title)+genre(g,true)+`<div class="wardrobe scene-${g.page}"><div class="portrait"></div><div class="wearCtl">
+ ${castMenu(g)}<h2>${g.item}</h2><p id="wstatus" aria-live="polite"></p>${act('wear','领取数字同款','solid')}<div class="wardlinks">${act('reset','重新体验','textbutton')}${act('twin-pass','查看数字档案','textbutton')}</div></div></div>`}
+function drawCast(){
+ const g=realm();let [name,desc,ph,empty,title,line]=g.cast[state.cast]
+ if(!wardrobeOpen()){
+  $('#heroCast').innerHTML=photo(ph,'','eager')+`<div><h1>${g.title} <em>${g.en}</em></h1><p>${desc} · ${g.item}</p></div>`;$('#castName').textContent=title;$('#castLine').textContent=line
+ }else{
+  $('.portrait').innerHTML=img(empty,'','eager')+img(ph,'dressed','eager')+`<div class="badge">${img(g.photos[0])}<div>${name} <small>${g.item}</small></div></div>`
+  drawWear()
+ }
+}
+function drawWear(){
+ let i=state.phase,g=realm(),name=g.cast[state.cast][0];$('.portrait').classList.toggle('equipped',i===2);$('#wstatus').innerText=[g.code+' · 一物一码领取体验',g.item+'已放入当前衣橱',name+'已佩戴「'+g.title+'」'][i];
+ $('[data-act="wear"]').innerHTML=['领取数字同款','给'+name+'戴上','取下'+g.short][i]+ic(i===2?'minus':'arrow-right');$('[data-act="reset"]').hidden=i===0
+}
+function twinPass(){
+ const g=realm(),ph=state.phase
+ popup(`<div class="sheet twinpass"><h2>${g.item} · 数字档案</h2><div class="item">${img(g.photos[0])}<p>${g.world}<br>${g.code} · 体验件<br>${g.cast[state.cast][1]}</p></div><div class="lines">${['扫码进入','领取同款','角色佩戴'].map((t,i)=>`<div><b>${t}</b><span>${ph>=i?ic('check')+' '+['已进入','已领取',g.cast[state.cast][0]+'佩戴中'][i]:['','','未佩戴'][i]||'待领取'}</span></div>`).join('')}</div><p class="fine">佩戴记录随当前衣橱同步，重新体验可重置。</p>${go(g.page,'对照实物设计')}</div>`)
+}
+function sceneFilm(){return topbar('金阙夜书 · 燕归','palace','燕归')+`<section class="filmChoice" id="branch">${chapter(0)}</section>`}
+function chapter(n){
+ const [im,small,t,txt]=[
+ ['palaceplain','序 · 宫门下钥前','你会怎样戴上这只燕？','子时之前，沈翎要将证词送出宫门。燕簪能让她入殿，取下的燕子却是渡船的信物。'],
+ ['palace','结局一 · 入殿','一声珠响，殿门开了。','她把簪子插回发间。垂珠轻响时，帘后有人接过了证词。次日，案卷上第一次写下了她自己的名字。'],
+ ['flightend','结局二 · 出城','她从此有了自己的名字。','她把燕子从簪上旋下，穿作项坠。天亮时，船家认出了那点蓝色，撑开竹篙。证词和她一起过了江。']
+ ][n]
+ return `<div class="branchImage">${img(im,'','eager')}<small>${small}</small></div><div class="decision"><h1>${t}</h1><p>${txt}</p>${n?go('palace','看两用燕簪','solid')+act('path-0','再选一次','textbutton'):`<div>${act('path-1','簪燕入殿','outline')}${act('path-2','摘燕过江','solid')}</div>`}</div>`
+}
+function initGame(){state.cast=realm().cast.length>1?chosenCast:0;state.phase=0;drawCast()}
+
+
+
+const feeds={
+ world:{n:[8632,276,1252,319],list:[['M','Mae','Could I wear this on a silk scarf without pulling the fabric?'],['A','Anouk','The last shot made me notice the tiny red crown. Is it a ruby?'],['E','Elin','Could the pin double as a pendant on a long chain?']]},
+ collection:{n:[5741,183,984,226],list:[['J','Jade','Is the little boat on the bangle carved into the stone?'],['R','Rin','The Moon Gate looks like the garden I visited in Suzhou. Can the chain be shorter?'],['T','Thea','Would the lavender magnolia sit well on the shoulder of a jacket?']]},
+ channel:{n:[3627,126,715,193],list:[['楠','楠意','能把耳坠改成耳夹吗？平时想搭白衬衫。'],['七','七月','两颗珍珠的纹路不一样，我能先选珠再做吗？'],['苒','小苒','想要一对短一些的，适合送妈妈。可以约看实物吗？']]}
+}
+function counters(){
+ const f=feeds[current];if(!f)return
+ let en=current!=='channel'
+ const labels=en?['likes','comments','saves','shares']:['赞','评论','收藏','分享']
+ const inc=[local(current+'like')==='1'?1:0,(state.notes||[]).length,local(current+'save')==='1'?1:0,0]
+ $$('.actions button').forEach((b,i)=>{let n=(f.n[i]+inc[i]).toLocaleString('en-US');$('small',b).textContent=n;b.setAttribute('aria-label',en?n+' '+labels[i]+' · sample engagement':labels[i]+n+' · 互动演示')})
+}
+function talkBack(){
+ const en=current!=='channel',f=feeds[current],notes=state.notes||(state.notes=[])
+ const draw=()=>{popup(`<section class="sheet chatbox" lang="${en?'en':'zh'}"><h2>${f.n[1]+notes.length} ${en?'comments':'条评论'}</h2>
+ <small>${en?'Sample thread · Your notes stay in this view':'互动演示 · 留言仅在当前页面可见'}</small>
+ <div class="threads"></div>
+ <form id="note"><input required autocomplete="off" aria-label="${en?'Write a note':'写下想法'}" maxlength="120" placeholder="${en?'Add a local note…':'写下想问的问题…'}"><button class="solid" type="submit">${en?'Add':'添加'}</button></form>
+ ${act('lead',(en?'Enquire about the piece':'进入微信选款群')+ic('arrow-right'),'link')}</section>`)
+ const box=$('.threads',view)
+ for(let [initial,name,msg] of [...notes,...f.list]){
+  const el=document.createElement('article');el.innerHTML='<i></i><div><b></b><p></p></div>'
+  $('i',el).textContent=initial;$('b',el).textContent=name;$('p',el).textContent=msg;box.appendChild(el)
+ }
+ $('#note').onsubmit=ev=>{ev.preventDefault();let inp=$('#note input');if(!inp.value.trim())return;notes.unshift([en?'Y':'我',en?'You':'我',inp.value.trim()]);counters();draw()}
+ }
+ draw()
+}
+function selection(){
+ let data=[
+ ['pair','星轨双坠','角色纪念日','《恋与深空》','有玩家从官方周边店预订定制戒指，受访者提到的购买价是 228 元。','先问愿不愿意每天戴。把角色的星轨缩成两枚银坠，单枚可选，成对时两颗星才会相对。背面能刻日期。','对比单枚与成对的预约。先看链长、扣头拉力和镶石牢度。','https://news.ifeng.com/c/8qYNF2dIZbZ','极目新闻 · 玩家采访','ip'],
+ ['charm','渡川金鲤手绳','国风动作与收藏','《黑神话：悟空》','北京商报援引周大福披露，该游戏联名系列半年内销售额超过 1.5 亿元。','黑绳上一点金，袖口露出时只看见鱼尾。给想要游戏信物又不爱大面积图案的人，同时保留整块玉佩的收藏款。','两种尺寸分别询价，分列金重与工费。先借样测试手绳，收到定金再做玉佩。','https://xinwen.bjd.com.cn/content/s6a7210e6e4b0e45f3fd5a059.html','北京商报 · IP 联名金饰','wuxia'],
+ ['swallow','燕归两用簪','互动影游与妆造','《盛世天下：女帝篇》','新华财经报道，游戏发售 12 天售出 200 万套。这个数字衡量影游付费规模。','玩家能选不同结局，也能决定青燕落在发间还是锁骨。先把戏里的簪首变成平时用得上的吊坠。','看完两条结局后，问更愿买单件项坠还是两用套装。打样先试暗扣和配重。','https://www.cnfin.com/hg-lb/detail/20260625/4431533_1.html','新华财经 · 互动影游','scene'],
+ ['fin','弧光耳骨夹','竞速与造型','跨界玩法','老凤祥与《蛋仔派对》把联名金饰和游戏地图放进同一轮活动。','借用让实物和游戏相互呼应的做法。在原创竞速世界里，赛车的尾翼、角色的耳夹和玩家的实物共用一条弧线。','这款先做佩戴测试。收集左右耳、夹口与舒适度的反馈，按预约安排后续。','https://www.cs.com.cn/ssgs/gsxw/202501/t20250110_6467612.html','中证网 · 联名玩法','speed']
+ ]
+ return topbar('玩家与选款')+`<section class="picks wrap"><div class="picksTop"><h1>从游戏里，戴到日常</h1><p>先看玩家为什么买，再决定第一件样品做什么。以下为智为爱原创选款，文中游戏名称用于市场观察。</p></div>
+ ${data.map(([pic,name,motive,real,proof,plan,check,url,paper,dest],i)=>`<article>${photo(pic)}<div><small>0${i+1}　${motive}</small><h2>${name}</h2><p>${plan}</p><p class="testPlan">${check}</p>${go(dest,i===2?'替女主做一次选择':'看原创角色与同款')}<details><summary>参考 · ${real}${ic('plus')}</summary><p>${proof}</p><a href="${url}" target="_blank" rel="noopener">${paper} ${ic('arrow-up-right')}</a></details></div></article>`).join('')}
+ </section>${footer()}`
+}
+
+
+const couture=[
+ ['necklace','项链','凤翎','Aile','plume','plumeworn','铂金 · 钻石 · 红宝石','用长短不一的钻羽勾出肩颈线，最下方留一滴红。颈圈的弧度和坠尖的位置，要配合礼服领口。','颈围','红宝石水滴','拆下坠饰','先按锁骨做颈圈弧度，逐节检查活动量。','按领口深度确定水滴的最低点，给吊环预留活动空间。','预留隐形卡扣，移去水滴后让两片钻羽在锁骨相接。'],
+ ['bracelet','手镯','听竹','Bambou','fold','foldworn','翡翠 · 黄金 · 马眼形钻石','两截竹枝顺着手腕错开，尖端的金叶只在手腕转动时显出完整轮廓。开口与铰链方便取戴。','腕围','错落金叶','素面竹节','先量腕围与腕骨高点，按玉料颜色配对。','按手腕宽度错开竹梢，收圆金叶末端。','减去叶片，只留金箍与竹节形的玉面。'],
+ ['hairpin','发簪','燕归','Hirondelle','swallow','palace','金工 · 蓝珐琅 · 珍珠','簪首是一只衔珠燕。藏在燕翼后的扣环让它能从发髻移到锁骨。','簪长或链长','燕簪','项坠','先试燕翼背面的拆装结构和活动珠链。','按发量调簪杆长度，确认重心靠近发髻。','将燕子拆作单坠，按领口选链长，核对左右平衡。'],
+ ['cuff','耳饰','弧光','Sillage','fin','racer','欧泊 · 镜面金属','三道金属弧线沿耳轮向后掠。留白减轻视觉重量，中心留给一块会随视角变色的欧泊。','耳廓尺寸','左耳','右耳','先以轻质样托确认夹口和着力点。','按左耳弧度调整翼尖，避开眼镜腿。','镜像调整至右耳，保留欧泊迎光的一面。'],
+ ['custom','戒指','镜湖','Reflet','verre','jardin']
+]
+const designNav=()=>`<div class="styleShelf"><nav aria-label="高级定制款式">${couture.map(([id,shape,name,en,pic])=>`<a href="#${id}" ${current===id?'aria-current="page"':''}>${img('t-'+pic,'','eager')}<b>${shape}</b></a>`).join('')}</nav></div>`
+function designSalon(){
+ let [id,kind,name,en,pic,worn,mat,description,dim,first,second,base]=couture.find(r=>r[0]===current)
+ return topbar('高级定制')+designNav()+`<section class="studio wrap high" id="designStudio"><div class="try"><div class="fit" id="pieceView">${photo(pic,'','eager')}</div>${seg('cut',['珠宝细节','佩戴效果'],0,'展示方式')}</div>
+ <div class="options"><small>${mat}</small><h1>${name} <em>${en}</em></h1><p>${description}</p>
+ <h3>试戴光线</h3>${seg('lightMode',lights,0,'选择光线')}
+ ${skip('commission','定制这件'+kind,'solid')}
+ ${go('lab','AI 看图找款')}&emsp;${go('twin','3D 调款')}</div></section>
+ <section class="designBrief" id="commission"><div class="wrap detail"><div>${photo(worn)}<p class="fine">${base}</p></div><div class="form"><h2>${name} · 定制单</h2><p>${name}${kind}，${mat}</p>${seg('edition',[first,second],0,'定制方向')}
+ <div class="advice"><small>设计师与工坊</small><p id="suggest" aria-live="polite"></p></div>
+ <div class="pair"><label>${dim}<input id="measure" maxlength="30" placeholder="可后补"></label><label>预算范围<input id="fund" maxlength="45" placeholder="与设计师商量"></label></div>
+ <label>佩戴场合与想改的细节<textarea id="preference" maxlength="260" rows="3" placeholder="衣服的颜色、常用的尺寸、纪念日刻字…"></textarea></label>
+ ${act('highnote','生成定制需求单'+ic('arrow-right'),'solid')}</div></div></section>${id==='hairpin'?`<div class="salonNext">${go('scene','替沈翎决定，燕簪还是项坠')}</div>`:id==='cuff'?`<div class="salonNext">${go('speed','看弧光的游戏故事')}</div>`:''}${next(4)}`
+}
+function drawHigh(){
+ let d=couture.find(r=>r[0]===current),{cut=0,edition=0,lightMode=0}=state
+ $('#pieceView').className='fit light'+lightMode
+ let k=d[4+cut];if(cut&&current==='hairpin'&&edition)k='flightend'
+ if($('#pieceView button')?.dataset.pic!==k)$('#pieceView').innerHTML=photo(k,'','eager')
+ $('#suggest').innerText=d[12+edition]
+}
+function highNote(){
+ let d=couture.find(r=>r[0]===current),i=state.edition||0
+ state.brief=['智为爱 · '+d[2]+d[1]+'定制',d[6]+' / '+d[9+i]+' / '+lights[state.lightMode||0],d[8]+'　'+($('#measure').value.trim()||'待量取'),'预算　'+($('#fund').value.trim()||'面议'),'工艺　'+d[11]+d[12+i],'需求　'+($('#preference').value.trim()||'按选款沟通'), '请复核尺寸、用料与锁扣结构，确认首样报价及交期。', SITE+'#'+current].join('\n')
+ popup(`<div class="sheet"><h2>定制需求单</h2>${img('t-'+d[4],'receipt')}<pre></pre>${act('copyBrief','复制给设计师','solid')}</div>`)
+ $('pre',view).textContent=state.brief
+}
+const imageRoutes={verre:['镜湖 · 祖母绿','custom'],glace:['镜湖 · 蓝宝石','custom'],pair:['星轨 · 双坠','ip'],charm:['渡川 · 金鲤手绳','wuxia'],koi:['渡川 · 白玉佩','wuxia'],fin:['弧光 · 耳夹','cuff'],scarlet:['鹤信 · 胸针','world'],gate:['月门 · 白玉坠','collection'],clouds:['云笺 · 项链','collection'],bamboo:['双竹 · 耳坠','collection'],magnolia:['初绽 · 胸针','collection'],mountains:['行舟 · 玉镯','collection'],fan:['折梅 · 胸针','collection'],fold:['听竹 · 手镯','bracelet'],plume:['凤翎 · 项链','necklace'],swallow:['燕归 · 两用簪','hairpin'],nova:['星轨 · 胸针','ip'],tide:['潮汐 · 耳坠','channel']}
+const externalTools={}
+function routeImage(k){
+ const dest=imageRoutes[k][1]
+ return dest==='collection'?dest+'?item='+k:k==='glace'?'custom?style=1':dest
+}
+function getTool(k){if(externalTools[k])return externalTools[k]
+ return externalTools[k]=new Promise((res,rej)=>{let a=document.createElement('script');a.onload=res;a.onerror=()=>{delete externalTools[k];rej(Error('load'))};a.src=A[k];document.head.append(a)})
+}
+function lab(){
+ return topbar('AI 看图找款')+`<section class="wrap lens">
+ <div class="lensHero">${img('fold','','eager')}<div><small>ATELIER　/　01</small><h1>临摹一束光</h1></div></div>
+ <div class="lensContent"><h2>在展厅里，找相近的款</h2><p>挑一张照片，AI 会比较轮廓、纹理与颜色，从本季作品中选出三款。</p>
+ <input type="file" accept="image/*" id="lensFile" hidden>${act('lens-pick',ic('camera')+'拍照或选取照片','solid')}
+ <div class="lensExamples"><small>也可以点一件试试</small><div>${['swallow','foldworn','glace','koi'].map(k=>act('match-'+k,img(k))).join('')}</div></div>
+ <p class="fine">照片只在本机分析。找款结果用于比较风格，材质和真伪请核对检测报告。</p>
+ <div id="matches" aria-live="polite"></div>
+ </div></section>${techStrip()}${footer()}`
+}
+function techStrip(){return `<section class="techStrip"><div class="wrap"><h2>一件珠宝的数字旅程</h2>
+ ${[['lab','01','AI 看图找款','从来图里找出相近的轮廓和颜色'],['twin','02','3D 数字孪生','转动戒托，比较石宽，记录尺寸'],['wear','03','游戏衣橱','首饰编号关联角色的佩戴状态'],['verify','04','查验与交付','单件档案对照来源、报告与封签']].filter(r=>r[0]!==current).map(([k,n,h,t])=>`<a href="#${k}"><i>${n}</i><div><b>${h}</b><small>${t}</small></div>${ic('arrow-right')}</a>`).join('')}</div></section>`}
+function initLens(){
+ let f=$('#lensFile');f.onchange=()=>{let file=f.files[0];f.value='';if(file)matchImage(URL.createObjectURL(file),true)}
+}
+async function matchImage(src,isFile=false){
+ let id=state.pass=(state.pass||0)+1,box=$('#matches'),s=state
+ const valid=()=>current==='lab'&&s===state&&state.pass===id
+ box.innerHTML='<p>正在本机比对款式…</p>';box.scrollIntoView({block:'nearest'})
+ try{
+  const image=new Image();image.src=src;await image.decode();if(!valid())return
+  let canvas=document.createElement('canvas');canvas.width=canvas.height=224;let ctx=canvas.getContext('2d');ctx.drawImage(image,0,0,224,224)
+  await getTool('neural');const analyze=await window.photoModel
+  if(!valid())return
+  let choices=analyze(canvas),seen=new Set(),rank=[]
+  const map={foldworn:'fold',plumeworn:'plume',saphir:'glace',jardin:'verre',ear:'tide',couture:'scarlet'}
+  for(let [photoKey] of choices){let key=map[photoKey]||photoKey;if(!imageRoutes[key]||seen.has(key))continue;rank.push(key);seen.add(key);if(rank.length===3)break}
+  box.innerHTML=`<div class="query"><div><h3>相近的三件作品</h3><small>按图像特征匹配</small></div>${act('lens-clear','清除','textbutton')}</div>${rank.map((k,i)=>`<a data-rank="${k}" href="#${routeImage(k)}">${img(k,'','eager')}<span><small>0${i+1}</small>${imageRoutes[k][0]}</span>${ic('arrow-right')}</a>`).join('')}`
+  $('.query',box).prepend(canvas);box.scrollIntoView({block:'nearest'})
+ }catch(e){if(valid())box.innerHTML='<p>本次未能完成比对。请换用清晰的 JPG 或 PNG，或先选一张展厅图片重试。</p>'}
+ finally{if(isFile)URL.revokeObjectURL(src)}
+}
+
+
+
+function twin(){
+ return topbar('镜湖 · 3D 数字孪生','custom','定制')+`<section class="twinStudio"><div class="modelDeck">
+ <div class="stage"><div id="gemStage" role="region" aria-label="三维模型"><p>正在准备戒托与主石…</p></div><div class="engrave">REFLET　 /　 01</div><small id="rotate">拖动戒指，查看镶口和戒臂</small></div>
+ ${seg('views3d',['整体','俯视','侧视'],0,'改变视角')}</div>
+ <div class="tuning"><h1>镜湖 <em>Reflet</em></h1><p>调整主石和戒圈的尺寸，转到侧面，看看戒托离手指有多高。</p>${seg('gold',styles,0,'更换材质')}
+ <label>主石宽度 <output id="sizeStone"></output><input type="range" id="stone" min="6" max="10" value="8" step=".5"></label>
+ <label>戒圈内径 <output id="sizeBand"></output><input type="range" id="diam" min="15" max="21" value="17" step=".5"></label>
+ ${act('passport','生成款式档案'+ic('arrow-right'),'solid')}<p class="fine">三维比例用于选款。工厂收到实际裸石后，复核包镶厚度、戒围与金重。</p>
+ </div></section>${techStrip()}${footer()}`
+}
+async function initTwin(){
+ const params=new URLSearchParams(location.hash.split('?')[1]||'')
+ const s=state
+ s.gold=params.get('v')==='1'?1:0;psel('gold',s.gold)
+ for(let [k,q] of [['stone','s'],['diam','d']]){if(params.has(q))$('#'+k).value=params.get(q);$('#'+k).oninput=refreshTwin}
+ refreshTwin()
+ clean=()=>s.model?.dispose()
+ try{
+  await getTool('model');if(s!==state)return
+  s.model=window.drawModel($('#gemStage'));refreshTwin();s.model.focus(s.views3d||0)
+ }catch(e){if(s===state){s.fallback=true;$('#rotate').textContent='当前浏览器以款式照片显示，尺寸可记录';$('#views3d').hidden=true;refreshTwin()}}
+}
+function refreshTwin(){
+ let stone=+$('#stone').value,diam=+$('#diam').value,style=state.gold
+ state.params={stone,diam,style};$('#sizeStone').textContent=stone.toFixed(1)+' mm';$('#sizeBand').textContent=diam.toFixed(1)+' mm'
+ state.model?.build(state.params);if(state.fallback)$('#gemStage').innerHTML=img(style?'glace':'verre','','eager')
+}
+async function passcard(){
+ const s=state,{stone,diam,style}=s.params
+ const code='RF-'+(style?'B':'G')+'-'+Math.round(stone*10)+'-'+Math.round(diam*10)
+ const href=SITE+'#twin?v='+style+'&s='+stone+'&d='+diam
+ let proof=''
+ if(window.crypto?.subtle){let bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ZHIWEIAI | '+code+' | rev 01'));proof=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('').slice(0,16)}
+ if(s!==state)return
+ s.brief=['镜湖 · '+code,'配色　'+styles[style],'主石宽度　'+stone.toFixed(1)+' mm','内径　'+diam.toFixed(1)+' mm','工艺　八角包镶，梯形侧石',...(proof?['版本摘要　'+proof]:[]),'请复核石料、戒托、首样工期和报价。',href].join('\n')
+ popup(`<div class="sheet twinpass"><h2>款式档案</h2><div class="twinThumb"></div><pre></pre>${act('copyBrief','复制档案与 3D 链接','solid')}<p class="fine">链接保留配色与尺寸。参数变动后，款式编号随之更新。</p></div>`)
+ $('pre',view).textContent=s.brief
+ let cn=$('#gemStage canvas');if(cn){let im=new Image();im.src=cn.toDataURL('image/png');$('.twinThumb').append(im)}else $('.twinThumb').innerHTML=img(style?'glace':'verre')
+}
+
+
 let saving=false
 const readyTxt=()=>{let b=$('.store');if(b)b.innerHTML=ic('check')+'已离线保存'}
 async function cacheWork(action){
@@ -437,7 +701,7 @@ async function cacheWork(action){
 async function offlineCheck(){
  if(OFFLINE||!$('.store'))return
  if(saving){$('.store').innerHTML=ic('download')+'保存中';return}
- try{if(await cacheWork('check')){readyTxt();if(navigator.onLine)navigator.serviceWorker.register('./sw.js').catch(()=>{})}}catch{}
+ try{if(navigator.onLine&&navigator.serviceWorker?.controller){let r=await navigator.serviceWorker.getRegistration();if(r)await r.update().catch(()=>{});if(r?.installing||r?.waiting){await new Promise(done=>{navigator.serviceWorker.addEventListener('controllerchange',done,{once:true});setTimeout(done,1700)})}}if(await cacheWork('check'))readyTxt()}catch{}
 }
 async function storeFiles(){
  if(saving)return;
@@ -451,6 +715,8 @@ function flip(e){
  if(k==='views'&&i===2&&!state.url){$('#pick').click();return}
  psel(k,i);
  switch(k){
+  case 'cut':case 'edition':case 'lightMode':state[k]=i;drawHigh();break;
+  case 'gold':state.gold=i;refreshTwin();break;case 'views3d':state.views3d=i;state.model?.focus(i);break;
   case 'cast':state.cast=chosenCast=i;drawCast();break;
   case 'channels':$('#slot').innerHTML=scene(i);break;
   case 'chats':chat(i);$('#reply').scrollIntoView({block:'nearest'});break;
@@ -465,18 +731,26 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-pic],[data-tab],[data-act]');if(!b)return;
  if(b.dataset.pic)return zoom(b.dataset.pic);if(b.dataset.tab)return flip(b);
  const a=b.dataset.act;
+ if(a.startsWith('path-')){$('#branch').innerHTML=chapter(Number(a.slice(-1)));window.scrollTo(0,0);return}
+ if(a.startsWith('match-')){matchImage(A[a.slice(6)]);return}
  if(a.startsWith('scroll-')){move(a.slice(7));return}
  switch(a){
+  case 'twin-pass':twinPass();break;
+  case 'passport':passcard();break;
+  case 'lens-pick':$('#lensFile').click();break;
+  case 'lens-clear':state.pass++;$('#matches').innerHTML='';break;
+  case 'highnote':highNote();break;
   case 'prev':hero(sel-1);break;case 'next':hero(sel+1);break;
   case 'qr':qr();break;case 'copy-link':closePop();copyText(SITE);break;
-  case 'share':case 'vshare':share();break;
+  case 'share':case 'vshare':if(current==='twin')share(document.title,SITE+'#twin?v='+state.gold+'&s='+state.params.stone+'&d='+state.params.diam);else share();break;
   case 'gallery':gallery();break;case 'store':storeFiles();break;
   case 'play':if(b.id!=='play'&&$('video').getBoundingClientRect().top<-60)$('video').scrollIntoView({block:'center'});playback();break;
   case 'music':playback(true);break;
   case 'like':case 'save':{
     let on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);local(current+a,on?'1':'0');
-    if(a==='save')tell(current!=='channel'?(on?'Saved on this device':'Removed'):(on?'已存入展厅的作品图册':'已取消收藏'));break}
-  case 'chat':if(current==='collection')inquiry('gate');else if(current==='world')inquiry();else move('community');break;
+    counters();if(a==='save')tell(current!=='channel'?(on?'Saved on this device':'Removed'):(on?'已存入展厅的作品图册':'已取消收藏'));break}
+  case 'chat':$('video')?.pause();talkBack();break;
+  case 'lead':closePop();if(current==='collection')inquiry('gate');else if(current==='world')inquiry();else move('community');break;
   case 'inquire':inquiry(b.dataset.item);break;
   case 'request':{
     let s=['Hello ZHIWEIAI, I am interested in '+(state.enquiry||'the In Flight crane brooch')+'.', 'Destination — '+($('#country').value.trim()||'To be confirmed'),'Occasion — '+$('#occasion').value,'Please confirm materials, price and delivery options.',SITE+'#'+current].join('\n');closePop();copyText(s);break}
@@ -489,22 +763,32 @@ document.addEventListener('click',e=>{
   case 'coop':cooperate();break;case 'copyCoop':closePop();copyText(state.coop);break;
  }
 })
-const pages={home,world,collection,channel,ip,wear,custom,verify,partners};
+const pages={home,world,collection,channel,ip,wear,custom,verify,partners,scene:sceneFilm,selection,lab,twin};
+for(let s of series){pages[s.page]=ip;pages[ward(s)]=wear}
+for(let a of couture.slice(0,-1))pages[a[0]]=designSalon
 function route(){
- let id=location.hash.slice(1);if(!Object.prototype.hasOwnProperty.call(pages,id))id='home';
+ let id=location.hash.slice(1).split('?')[0];if(!Object.prototype.hasOwnProperty.call(pages,id))id='home';
  if(viewer.open)closePop();clean();clean=()=>{};state={};current=id;
  $('#toast').classList.remove('on');root.innerHTML=pages[id]();
  let idx=works.findIndex(w=>w[0]===id);
- if(idx>=0)sel=idx;else if(id==='wear')sel=2;
+ if(idx>=0)sel=idx;else if(pages[id]===wear||pages[id]===ip||id==='scene')sel=2;else if(pages[id]===designSalon||['custom','lab','twin'].includes(id))sel=3;
  let name=idx<0?({home:'AI × 珠宝',collection:'A Garden to Wear',wear:'星轨衣橱',partners:'合作洽谈'})[id]:works[idx][1]+' · '+works[idx][2];
+ name=name||({twin:'3D 数字孪生',lab:'AI 看图找款',selection:'年轻玩家与选款',scene:'金阙夜书 · 燕归',custom:'镜湖 · 高级定制'})[id]||couture.find(c=>c[0]===id)?.[2]||realm().title
  document.title=id==='collection'||id==='world'?(id==='world'?'In Flight':'A Garden to Wear')+' | ZHIWEIAI':name+'｜智为爱珠宝展厅';
  $('meta[name=theme-color]').content=id==='home'?'#390403':'#faf7f1';
  if(id==='home')homeBind();
  if(id==='world'||id==='channel'||id==='collection')feedBind();
  if(id==='channel'){math();$$('.calc input').forEach(b=>b.oninput=math)}
- if(id==='ip'||id==='wear'){state.cast=chosenCast;state.phase=0;drawCast()}
- if(id==='custom')designInit();
+ if(pages[id]===ip||pages[id]===wear)initGame()
+ if(pages[id]===designSalon)drawHigh()
+ if(id==='lab')initLens()
+ if(id==='twin')initTwin()
+ if(id==='custom'){designInit();if(location.hash.includes('style=1')){state.style=1;drawTry()}}
  window.scrollTo(0,0);root.focus({preventScroll:true});
+ const piece=new URLSearchParams(location.hash.split('?')[1]||'').get('item')
+ if(id==='collection'&&jewels.some(([k])=>k===piece)){
+  requestAnimationFrame(()=>document.getElementById('g-'+piece)?.scrollIntoView({block:'start'}))
+ }
 }
 document.addEventListener('keydown',e=>{if(viewer.open||current!=='home')return;if(e.key==='ArrowRight'||e.key==='ArrowLeft')hero(sel+(e.key==='ArrowRight'?1:-1))})
 if('scrollRestoration' in history)history.scrollRestoration='manual'
