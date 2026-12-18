@@ -397,7 +397,7 @@ function playback(sound=false){
  if(v.paused)v.play().catch(()=>{tell(current!=='channel'?'Tap to play again':'轻点画面重新播放')});else if(!sound)v.pause()
 }
 function campaignActions(isEn){
- let en=isEn!=='tide';return `<div class="flinks">${act('play',ic('play')+(en?'Play film':'播放 AI 短片'),'textbutton')}<a class="textbutton" href="${A[isEn+'Film']}" download="${isEn==='garden'?'A-Garden-to-Wear':en?'In-Flight':'潮汐'}.mp4">${ic('download')}${en?'Save film':'保存视频'}</a></div>`
+ let en=isEn!=='tide';return `<div class="flinks">${act('play',ic('play')+(en?'Play film':'播放 AI 短片'),'textbutton')}<a class="textbutton" href="${navigator.onLine?A[isEn+'Film']:filmSource(isEn)}" download="${isEn==='garden'?'A-Garden-to-Wear':en?'In-Flight':'潮汐'}.mp4">${ic('download')}${en?'Save film':'保存视频'}</a></div>`
 }
 
 
@@ -936,6 +936,49 @@ for(const evt of ['playing','pause','ended'])document.addEventListener(evt,e=>{
 
 
 let saving=false
+// On iOS, direct Cache Storage reads keep the open page working even if
+// the WebView suspends network requests before they reach a service worker.
+let mounted='',mountPromise
+const filePaths={...A},savedDocs={}
+let checkedUpdate=false
+function mountMedia(name){
+ if(!name||!name.startsWith('zw-jewels-')||!window.caches||mounted===name)return
+ if(mountPromise)return mountPromise
+ const ua=navigator.userAgent
+ if(!/iPhone|iPad|iPod|AppleWebKit/i.test(ua)||(/Chrome\//.test(ua)&&!/iPhone|iPad|iPod/.test(ua)))return
+ mountPromise=(async()=>{
+  const c=await caches.open(name),todo=Object.entries(filePaths).filter(([k,v])=>typeof v==='string'&&v.startsWith('m/'))
+  for(const key of ['brief.pdf','lookbook.pdf','booth.jpg'])todo.push(['doc:'+key,'m/'+key])
+  async function drain(){
+   while(todo.length){
+    const [key,src]=todo.shift()
+    let hit=await c.match(new URL(src,location.href).href,{ignoreSearch:true})
+    if(!hit)continue
+    let data=await hit.blob()
+    if(!data.size)continue
+    if(src.endsWith('.js'))data=data.slice(0,data.size,'text/javascript')
+    const val=key.startsWith('doc:')?URL.createObjectURL(data):await new Promise((resolve,reject)=>{
+      const reader=new FileReader()
+      reader.onload=()=>resolve(reader.result)
+      reader.onerror=()=>reject(reader.error)
+      reader.readAsDataURL(data)
+    })
+    if(key.startsWith('doc:'))savedDocs[src]=val
+    else A[key]=val
+   }
+  }
+  await Promise.all([drain(),drain(),drain(),drain()])
+  mounted=name
+  wireDocs()
+ })().catch(()=>{}).finally(()=>{mountPromise=null})
+ return mountPromise
+}
+function wireDocs(){
+ for(const a of document.querySelectorAll('a[href^="m/"]')){
+  const local=savedDocs[a.getAttribute('href')]
+  if(local)a.href=local
+ }
+}
 const readyTxt=()=>{let b=$('.store');if(b)b.innerHTML=ic('check')+'已离线保存'}
 async function cacheWork(action){
  if(OFFLINE||!('serviceWorker'in navigator)||!window.isSecureContext)throw Error('unsupported')
@@ -945,7 +988,7 @@ async function cacheWork(action){
  r=await navigator.serviceWorker.ready;
  return new Promise((resolve,reject)=>{
  let ch=new MessageChannel(),t=setTimeout(()=>reject(Error('timeout')),110000)
- ch.port1.onmessage=e=>{clearTimeout(t);ch.port1.close();if(e.data==='error')reject(Error('storage'));else resolve(e.data==='ok')};
+ ch.port1.onmessage=e=>{clearTimeout(t);ch.port1.close();if(e.data==='error')reject(Error('storage'));else if(e.data?.status==='ok'){Promise.resolve(mountMedia(e.data.cache)).then(()=>resolve(true),()=>resolve(true))}else resolve(e.data==='ok')};
  const mobile=action==='save'&&(matchMedia('(max-width:864px)').matches||matchMedia('(pointer:coarse)').matches||navigator.connection?.saveData)
  r.active.postMessage(mobile?'save-mobile':action,[ch.port2])
  })
@@ -953,7 +996,7 @@ async function cacheWork(action){
 async function offlineCheck(){
  if(OFFLINE||!$('.store'))return
  if(saving){$('.store').innerHTML=ic('download')+'保存中';return}
- try{if(navigator.onLine&&navigator.serviceWorker?.controller){let r=await navigator.serviceWorker.getRegistration();if(r)await r.update().catch(()=>{});if(r?.installing||r?.waiting){await new Promise(done=>{navigator.serviceWorker.addEventListener('controllerchange',done,{once:true});setTimeout(done,1700)})}}if(await cacheWork('check'))readyTxt()}catch{}
+ try{if(!checkedUpdate&&navigator.onLine&&navigator.serviceWorker?.controller){checkedUpdate=true;let r=await navigator.serviceWorker.getRegistration();if(r)await r.update().catch(()=>{});if(r?.installing||r?.waiting){await new Promise(done=>{navigator.serviceWorker.addEventListener('controllerchange',done,{once:true});setTimeout(done,1700)})}}if(await cacheWork('check'))readyTxt()}catch{}
 }
 async function storeFiles(){
  if(saving)return;
@@ -1023,8 +1066,9 @@ for(let a of couture.slice(0,-1))pages[a[0]]=designSalon
 function route(){
  let id=location.hash.slice(1).split('?')[0];if(!Object.prototype.hasOwnProperty.call(pages,id))id='home';
  if(viewer.open)closePop();clean();clean=()=>{};state={};current=id;
- if(!OFFLINE&&location.hostname.endsWith('.tcloudbaseapp.com')){
-   const canonical=id==='home'?SITE:publicLink(location.hash)+location.hash
+ if(!OFFLINE&&/^https?:$/.test(location.protocol)){
+   const here=location.origin+location.pathname
+   const canonical=id==='home'?here:here+publicLink(location.hash).slice(SITE.length)+location.hash
    if(canonical!==location.href)history.replaceState(null,'',canonical)
  }
  $('#toast').classList.remove('on');root.innerHTML=pages[id]();
@@ -1034,7 +1078,7 @@ function route(){
  name=name||({courtyard:'庭间 · In the Courtyard',after:'六点以后 · After Six',twin:'3D 数字孪生',lab:'AI 看图找款',selection:'年轻玩家与选款',scene:'金阙夜书 · 燕归',custom:'镜湖 · 高级定制'})[id]||couture.find(c=>c[0]===id)?.[2]||realm().title
  document.title=id==='collection'||id==='world'?(id==='world'?'In Flight':'A Garden to Wear')+' | ZHIWEIAI':name+'｜智为爱珠宝展厅';
  $('meta[name=theme-color]').content=id==='home'?'#390403':'#faf7f1';
- if(id==='home')offlineCheck()
+ if(id==='home'){wireDocs();offlineCheck()}
  if(id==='editions')homeBind()
  if(id==='gifts'){const tab=$('.letterNav [aria-current]'),rail=$('.letterNav');rail.scrollLeft=tab.offsetLeft-(rail.clientWidth-tab.clientWidth)/2}
  if(id==='world'||id==='channel'||id==='collection')feedBind();
@@ -1069,6 +1113,14 @@ function incomingPage(){
 }
 if(!OFFLINE && !location.hash && incomingPage())history.replaceState(null,'',location.pathname+location.search+'#'+incomingPage())
 if('scrollRestoration' in history)history.scrollRestoration='manual'
-viewer.addEventListener('click',e=>{if(e.target.closest('a'))closePop()});addEventListener('hashchange',route);route()
+viewer.addEventListener('click',e=>{if(e.target.closest('a'))closePop()});let displayedPath=null
+function syncRoute(){
+ if(displayedPath===location.hash)return
+ route()
+ displayedPath=location.hash
+}
+addEventListener('popstate',syncRoute)
+addEventListener('hashchange',syncRoute)
+syncRoute()
 
 </script></body></html>
